@@ -11,9 +11,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping(path = "/api/v1") // In future
 public class HelloController {
 
-	@GetMapping("/hello")
+	@GetMapping("/greet")
 	public ResponseEntity<String> getHello() {
-		return ResponseEntity.ok().body("welcom");
+		return ResponseEntity.ok().body("welcome to my world");
 	}
 
 	@GetMapping("/good")
